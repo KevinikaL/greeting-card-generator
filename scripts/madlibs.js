@@ -9,6 +9,7 @@ let closings = [
   "Paint boldly and sip happily!",
   "Here's to good vibes and great art!",
   "Until the next masterpiece!",
+  "Brushes down, glasses up!",
 ];
 
 function randomNumber(a, b) {
