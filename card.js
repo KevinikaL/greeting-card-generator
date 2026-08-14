@@ -4,6 +4,19 @@ let nameInput = document.getElementById("name-input");
 let adjectiveInput = document.getElementById("adjective-input");
 let nounInput = document.getElementById("noun-input");
 let cardText = document.getElementById("card-text");
+let closingText = document.getElementById("closing-text");
+
+let closings = [
+    "Brushes down, glasses up!",
+    "Paint boldly and sip happily!",
+    "Cheers to creativity and good company!",
+    "Here's to good vibes and great art!",
+    "Until the next masterpiece!",
+  ];
+
+  function randomNumber(a, b) {
+    return Math.floor(Math.random() * (b - a + 1)) + a;
+  }
 
 function makeCard() {
   let friendName = nameInput.value;
@@ -12,6 +25,8 @@ function makeCard() {
 
   cardText.textContent =
     "Cheers to you, " + friendName + "! You are as " + adjective + " as a " + noun + ".";
+    let closing = closings[randomNumber(0, closings.length - 1)];
+  closingText.textContent = closing;
 }
 
 makeButton.addEventListener("click", makeCard);
