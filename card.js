@@ -5,6 +5,7 @@ let adjectiveInput = document.getElementById("adjective-input");
 let nounInput = document.getElementById("noun-input");
 let cardText = document.getElementById("card-text");
 let closingText = document.getElementById("closing-text");
+let surpriseButton = document.getElementById("surprise-button");
 
 let closings = [
     "Brushes down, glasses up!",
@@ -14,8 +15,8 @@ let closings = [
     "Until the next masterpiece!",
   ];
 
-  function randomNumber(a, b) {
-    return Math.floor(Math.random() * (b - a + 1)) + a;
+function randomNumber(a, b) {
+  return Math.floor(Math.random() * (b - a + 1)) + a;
   }
 
 function makeCard() {
@@ -28,5 +29,10 @@ function makeCard() {
     let closing = closings[randomNumber(0, closings.length - 1)];
   closingText.textContent = closing;
 }
+function surpriseMe() {
+    let index = randomNumber(0, closings.length - 1);
+    closingText.textContent = closings[index];
+  }
 
 makeButton.addEventListener("click", makeCard);
+surpriseButton.addEventListener("click", surpriseMe);
