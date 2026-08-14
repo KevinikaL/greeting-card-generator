@@ -6,6 +6,7 @@ let nounInput = document.getElementById("noun-input");
 let cardText = document.getElementById("card-text");
 let closingText = document.getElementById("closing-text");
 let surpriseButton = document.getElementById("surprise-button");
+let cardSection = document.getElementById("card-section");
 
 let closings = [
     "Brushes down, glasses up!",
@@ -20,16 +21,20 @@ function randomNumber(a, b) {
   }
 
 function makeCard() {
+  cardSection.hidden = false;
+
   let friendName = nameInput.value;
   let adjective = adjectiveInput.value;
   let noun = nounInput.value;
 
   cardText.textContent =
     "Cheers to you, " + friendName + "! You are as " + adjective + " as a " + noun + ".";
+ 
     let closing = closings[randomNumber(0, closings.length - 1)];
   closingText.textContent = closing;
 }
 function surpriseMe() {
+
     let index = randomNumber(0, closings.length - 1);
     closingText.textContent = closings[index];
   }
