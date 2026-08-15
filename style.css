@@ -1,0 +1,57 @@
+body {
+    background-color: #fff7f3;
+  }
+  
+  main {
+    max-width: 750px;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #7a3e65;
+  }
+  
+  #order-section {
+    padding: 2rem;
+  }
+  
+  label {
+    font-weight: bold;
+  }
+  
+  input {
+    background-color: white;
+    border: 2px solid #d8a7b1;
+  }
+  
+  input:focus {
+    border-color: #7a3e65;
+    box-shadow: 0 0 0 0.2rem rgba(122, 62, 101, 0.2);
+  }
+  
+  button {
+    background-color: #7a3e65;
+    border-color: #7a3e65;
+  }
+  
+  #card-section article {
+    text-align: center;
+    border: 2px solid #d8a7b1;
+    border-radius: 1rem;
+    padding: 2rem;
+  }
+  
+  #card-text {
+    font-size: 1.25rem;
+  }
+  
+  #closing-text {
+    font-style: italic;
+    color: #7a3e65;
+  }
+  
+  #bonus-line {
+    margin-top: 1.5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
