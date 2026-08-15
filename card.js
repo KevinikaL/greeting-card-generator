@@ -6,7 +6,9 @@ let nounInput = document.getElementById("noun-input");
 let cardText = document.getElementById("card-text");
 let closingText = document.getElementById("closing-text");
 let surpriseButton = document.getElementById("surprise-button");
+let resetButton = document.getElementById("reset-button");
 let cardSection = document.getElementById("card-section");
+
 
 let closings = [
     "Brushes down, glasses up!",
@@ -38,6 +40,13 @@ function surpriseMe() {
     let index = randomNumber(0, closings.length - 1);
     closingText.textContent = closings[index];
   }
+  function resetGenerator() {
+    nameInput.value = "";
+    adjectiveInput.value = "";
+    nounInput.value = "";
+    cardSection.hidden = true;
+  }
 
 makeButton.addEventListener("click", makeCard);
 surpriseButton.addEventListener("click", surpriseMe);
+resetButton.addEventListener("click", resetGenerator);
