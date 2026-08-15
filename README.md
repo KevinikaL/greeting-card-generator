@@ -9,4 +9,4 @@ Fill in a name, adjective, and noun to create a personalized card with a random 
 
 ## Live
 
-- Live link coming soon
+- https://kevinikal.github.io/greeting-card-generator/
